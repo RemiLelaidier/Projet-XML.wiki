@@ -16,7 +16,7 @@ $ mvn jetty:run
 
 Tous les retours sont faits sous la forme d'un JSON
 
-Method       | Chemin        | Retour
+Methode      | Chemin        | Retour
 ------------ | ------------- | -------------
 GET | **/centers/list** | La liste des centres de recherches de l'INRIA avec pour chaque centre :<ul><li>Nom du centre</li><li>La localisation du centre(longitude , latitude)</li><li>Nombre d'équipes actives dans le centre</li><li>Nombre d'équipes fermées dans le centre</li><li>Nombre de personnes par centre</li></ul>
 GET | **/center/{id}** | Les informations d'un centre désigné par son id : <ul><li>Nom du centre</li><li>Nombre de personnes dans le centre</li><li>Nombre d'équipes actives dans le centre</li><li>Nombre d'équipes fermées dans le centre</li></ul>
