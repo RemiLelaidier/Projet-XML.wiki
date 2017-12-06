@@ -19,6 +19,6 @@ Tous les retours sont faits sous la forme d'un JSON
 Methode      | Chemin        | Retour
 ------------ | ------------- | -------------
 GET | **/centers/list** | La liste des centres de recherches de l'INRIA avec pour chaque centre :<ul><li>Nom du centre</li><li>La localisation du centre(longitude , latitude)</li><li>Nombre d'équipes actives dans le centre</li><li>Nombre d'équipes fermées dans le centre</li><li>Nombre de personnes par centre</li></ul>
-GET | **/center/{id}** | Les informations d'un centre désigné par son id : <ul><li>Nom du centre</li><li>Nombre de personnes dans le centre</li><li>Nombre d'équipes actives dans le centre</li><li>Nombre d'équipes fermées dans le centre</li></ul>
+GET | **/centers/{id}** | Les informations d'un centre désigné par son id : <ul><li>Nom du centre</li><li>Nombre de personnes dans le centre</li><li>Nombre d'équipes actives dans le centre</li><li>Nombre d'équipes fermées dans le centre</li></ul>
 GET | **/teams/list/open** | La liste des équipes actives :<ul><li>Nom de l'équipe</li><li>Nombre de personnes dans l'équipe</li><li>Le nom du centre où elle se trouve</li></ul>
 GET | **/teams/list/close** | La liste des équipes fermées :<ul><li>Nom de l'équipe</li><li>Nombre de personnes dans l'équipe</li><li>Le nom du centre où elle se trouve</li><li>La date de fermeture</li></ul>
