@@ -11,6 +11,10 @@
 ```terminal
 $ mvn clean war:war
 ```
+- Créer les sources depuis le XML
+```
+$ mvn jaxb2:xjc
+```
 - Lancer le serveur jetty :
 ```terminal
 $ mvn jetty:run
