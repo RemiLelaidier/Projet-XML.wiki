@@ -7,12 +7,21 @@
 ## Initialisation
 
 - Placer vous dans le dossier **serv**
-- Faites la commande :
+- Créer le package web :
+```terminal
+$ mvn clean war:war
+```
+- Lancer le serveur jetty :
 ```terminal
 $ mvn jetty:run
 ```
+- Le port par defaut est **8080**
+- Pour accéder à l'api avec son navigateur, sur son navigateur on va à l'adresse :
+```
+127.0.0.1:8080/serv
+```
 
-## Route de l'API
+## Routes de l'API
 
 Tous les retours sont faits sous la forme d'un JSON
 
