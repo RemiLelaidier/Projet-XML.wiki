@@ -33,16 +33,13 @@ polymer serve
 
 ## Ajouter un composant depuis webcomponents.org :
 
-Tout d'abord, on l'ajoute dans le bower.json, dans la section dependancies
 ```
-"dependencies": {
-    ...
-    "nomDuComposant": "lien fourni dans webcomponents"
-    ...
-  }
+bower install --save <nom du composant>
 ```
 
-Ensuite on l'installe
-```
-bower install
-```
+## Tester avec l'api en local
+
+Vous devez installer cette extension pour chrome [ici](https://chrome.google.com/webstore/category/extensions?utm_source=chrome-app-launcher-info-dialog)
+
+Sinon vous vous retrouverez avec une belle erreur CORS.
+
